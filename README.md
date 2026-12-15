@@ -1,4 +1,4 @@
-# Soundar586.github.io
+# Soundar's Portfolio
 
 Personal portfolio website for **Soundira Ragavendiran S (Soundar)** — Aspiring AI & Machine Learning Engineer.
 
@@ -7,17 +7,20 @@ Built as a fast, accessible static site using plain HTML, CSS, and vanilla JavaS
 ## File Structure
 
 ```text
-Soundar586.github.io/
+My_protfolio/
+├── .github/
+│   └── workflows/
+│       └── pages.yml
 ├── assets/
 │   ├── favicon.svg
-│   └── profile-placeholder.svg
+│   ├── profile-placeholder1.svg
+│   └── profile.svg
 ├── css/
 │   └── styles.css
 ├── js/
 │   └── main.js
 ├── index.html
-├── README.md
-└── resume.pdf                  # Add your resume PDF here
+└── README.md
 ```
 
 ## Local Preview
@@ -35,23 +38,18 @@ Alternatively, in VS Code, install the **Live Server** extension, right-click `i
 
 ## GitHub Pages Deployment
 
-1. Make sure your GitHub repository is named `Soundar586.github.io`.
-2. Add your `resume.pdf` to the root folder and replace any placeholders listed below.
-3. Commit and push to the `main` branch:
+This repository is named `My_protfolio`, so GitHub Pages publishes it as a project site at:
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Build portfolio website"
-   git branch -M main
-   git remote add origin https://github.com/Soundar586/Soundar586.github.io.git
-   git push -u origin main
-   ```
+`https://soundar586.github.io/My_protfolio/`
 
-4. In your repository on GitHub, open **Settings → Pages**:
-   - **Source**: `Deploy from a branch`
-   - **Branch**: `main` / `/ (root)`
-5. Your site will be published at `https://soundar586.github.io`.
+To enable deployment:
+
+1. In the GitHub repository, open **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push changes to the `main` branch, or run the **Deploy static site to GitHub Pages** workflow from the **Actions** tab.
+4. Once the workflow succeeds, open the URL above. Future pushes to `main` deploy automatically.
+
+The workflow in `.github/workflows/pages.yml` publishes this static site directly; no build step is required.
 
 ## How to Update Projects
 
