@@ -1,6 +1,6 @@
 # Soundar's Portfolio
 
-Personal portfolio website for **Soundira Ragavendiran S (Soundar)** — Aspiring AI & Machine Learning Engineer.
+Personal portfolio website for **Soundira Ragavendiran S (Soundar)**.
 
 Built as a fast, accessible static site using plain HTML, CSS, and vanilla JavaScript.
 
